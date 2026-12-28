@@ -116,3 +116,11 @@ st.write("Support: x ≥ 0, y ≥ 0 and −1 ≤ α ≤ 1.")
 
 st.success("Interactive FGM Distribution Exhibition")
 st.caption("M.Sc. Statistics | Rajagiri College of Social Sciences")
+st.subheader("7. FGM Bivariate Distribution Animation")
+
+st.write(
+    "Observe how the joint probability density "
+    "changes as the dependence parameter α varies."
+)
+
+st.video("FGM_Bivariate_Animation.mp4")
