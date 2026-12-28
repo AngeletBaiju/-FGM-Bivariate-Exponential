@@ -1,0 +1,36 @@
+FGM Bivariate Exponential Distribution
+
+Project Overview
+
+This project explores the Farlie–Gumbel–Morgenstern (FGM) Bivariate Exponential Distribution using mathematical derivations, Python simulation, and graphical visualization.
+
+Objectives
+
+- Study the joint PDF and joint CDF.
+- Examine marginal and conditional distributions.
+- Analyze the dependence parameter (α).
+- Calculate mean, variance, covariance, and correlation.
+- Visualize the distribution using Python.
+
+Mathematical Model
+
+[
+f(x,y)=e^{-x-y}[1+\alpha(2e^{-x}-1)(2e^{-y}-1)]
+]
+
+where (x,y\geq0) and (-1\leq\alpha\leq1).
+
+Files Included
+
+- "gumbel.py" – Python code.
+- "simulated_data.csv" – Simulated data.
+- "statistical_properties.csv" – Statistical summaries.
+
+Tools Used
+
+Python, NumPy, Pandas, Matplotlib, and Google Colab.
+
+Author
+
+M.Sc. Statistics
+Rajagiri College of Social Sciences
